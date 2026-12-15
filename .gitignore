@@ -33,4 +33,4 @@ build/
 .vscode/
 
 ##ignore my local data details
-src/main/resources/app-security.yml
+application-secret.yml
